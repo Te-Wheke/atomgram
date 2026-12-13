@@ -1,0 +1,2081 @@
+# GROK IMPLEMENTATION MASTER PROMPT
+# ATOMGRAM — SCIENTIFICALLY ACCURATE 3D ATOMIC OBSERVATION, QUANTUM MODELLING & NUCLEAR EXPERIMENTATION ENVIRONMENT
+
+## 1. PROJECT IDENTITY AND OBJECTIVE
+
+**Project:** AtomGram  
+**Workspace:** `~/AttomGram/grok-workspace-4`  
+**Environment:** Ubuntu, local Vite development environment  
+**Development address:** `http://localhost:8080`  
+**Operating principle:** 100% local-first, offline-capable, scientifically defensible.
+
+### Primary objective
+
+Transform AtomGram into a comprehensive, interactive scientific observation and experimentation environment for investigating atomic structures, electron configurations, quantum properties, nuclear structures, subatomic particles, isotopes, ions, and documented atomic and nuclear processes.
+
+Use the functional interaction patterns of:
+
+https://33science.com/atom-3d-model/
+
+as an external UX reference.
+
+However, AtomGram must go beyond reproducing a conventional educational atom viewer.
+
+It must distinguish between:
+
+1. Experimentally measured physical properties.
+2. Critically evaluated scientific records.
+3. Mathematically derived physical quantities.
+4. Theoretical and approximate scientific models.
+5. Hypothetical experimental conditions.
+6. Illustrative visual representations.
+
+The application must be scientifically useful, not merely visually convincing.
+
+**Fundamental architectural principle:**
+
+The scientific data and calculation layers govern the visualisation. The visualisation must never become the authority for the scientific claims it communicates.
+
+---
+
+# 2. NON-NEGOTIABLE IMPLEMENTATION RULES
+
+## 2.1 Repository inspection before modifications
+
+Before changing any code:
+
+1. Inspect the complete repository structure.
+2. Run `git status` and identify existing modifications.
+3. Inspect `package.json`, lockfiles and installed dependencies.
+4. Identify the existing application framework.
+5. Identify the existing 3D rendering technology.
+6. Map all existing atomic, nuclear, particle and element data.
+7. Identify existing database structures, APIs, stores, state transitions and persistence.
+8. Inspect existing diagrams, visual assets, shaders, models and animation implementations.
+9. Identify existing application routes, controls, interactive components and tests.
+10. Run the existing build and tests to establish a baseline.
+
+Do not assume that suggested filenames in this specification already exist.
+
+Do not replace an existing working subsystem simply because a new implementation would be easier to develop.
+
+Maintain the application's existing working features unless a documented scientific or architectural reason justifies modification.
+
+## 2.2 Offline and local-first requirements
+
+The application must not depend on external network availability.
+
+Mandatory requirements:
+
+- Bundle datasets locally.
+- Bundle fonts locally.
+- Bundle shaders locally.
+- Bundle diagrams and model assets locally.
+- Bundle all required visualisation dependencies.
+- Avoid CDN dependencies.
+- Avoid external API calls.
+- Avoid remote image requests.
+- Avoid external runtime scientific calculations.
+- Avoid telemetry and analytics requests.
+- Avoid remote font loading.
+- Preserve application functionality without internet connectivity.
+
+Use installed dependencies and locally available source material.
+
+Do not use `curl`, remote APIs or external network requests to silently populate scientific datasets during implementation.
+
+If required scientific data is unavailable locally, record the missing dataset and its intended authoritative source. Do not fabricate a replacement.
+
+The 33Science website is a design and interaction reference, not a runtime dependency.
+
+---
+
+# 3. SCIENTIFIC INTEGRITY AND APPROXIMATION CORRECTION FRAMEWORK
+
+This is the most important section of the implementation.
+
+AtomGram may already contain approximate atomic, quantum, nuclear and particle visualisations.
+
+Do not automatically assume these visualisations are scientifically accurate merely because they look convincing.
+
+Before enhancing them, identify what each existing implementation actually represents.
+
+## 3.1 Mandatory approximation audit
+
+Create an Approximation Register.
+
+Inspect every existing:
+
+- Atomic representation.
+- Electron animation.
+- Electron shell.
+- Orbital model.
+- Nucleus representation.
+- Proton and neutron model.
+- Quark representation.
+- Particle animation.
+- Nuclear experiment.
+- Element configuration.
+- Isotope record.
+- Nuclear stability classification.
+- Particle colour convention.
+- Energy transition.
+- Diagram and educational explanation.
+
+For each existing approximation, record:
+
+| Attribute | Required information |
+|---|---|
+| Approximation ID | Unique identifier |
+| Existing implementation | Actual component or subsystem |
+| Location | Verified repository path |
+| Current behaviour | What the application currently displays or calculates |
+| Intended physical concept | What the implementation is attempting to represent |
+| Scientific assessment | Accurate, simplified, incomplete, misleading or unsupported |
+| Error severity | Critical, high, moderate or low |
+| Scientific evidence | Applicable source or established equation |
+| Required correction | Specific change |
+| Visual disclosure | What the user must be told |
+| Validation | How scientific correctness will be tested |
+| Status | Existing, corrected, accepted approximation or unresolved |
+
+Do not invent current behaviour. Inspect the actual implementation.
+
+### Approximation classification
+
+Use these classifications:
+
+**A. Physically supported representation**
+
+A representation based on documented scientific measurements or a validated physical model.
+
+**B. Scientifically justified approximation**
+
+A simplified representation with a defined mathematical basis and clearly stated limitations.
+
+**C. Educational abstraction**
+
+A useful visual explanation that does not reproduce physical reality directly.
+
+**D. Hypothetical representation**
+
+An exploratory state or model that has not been established experimentally.
+
+**E. Unsupported or misleading representation**
+
+A visualisation or calculation that makes claims beyond its scientific basis.
+
+Unsupported representations must be corrected, removed or explicitly downgraded to illustrative status.
+
+An approximation must never silently become an asserted physical fact.
+
+---
+
+# 4. SCIENTIFIC FOUNDATIONS AND REQUIRED CORRECTIONS
+
+## 4.1 Atomic identity, isotopes and ions
+
+Implement the following invariant relationships:
+
+- Proton count Z defines elemental identity.
+- Neutron count N determines the nuclide composition.
+- Mass number A = Z + N.
+- Electron count Ne determines the atomic charge state.
+- Net charge in elementary charge units is q = Z - Ne.
+
+Changing electron count must not alter elemental identity or nuclear composition.
+
+Changing neutron count must not change elemental identity.
+
+Changing proton count changes elemental identity and must be treated as a nuclear transformation, not ordinary electron manipulation.
+
+Distinguish:
+
+- Element.
+- Isotope.
+- Nuclide.
+- Nuclear isomer.
+- Neutral atom.
+- Positive ion.
+- Negative ion.
+- Excited atomic state.
+- Excited nuclear state.
+- Hypothetical nuclear composition.
+
+Do not treat every mathematically possible combination of protons and neutrons as an experimentally established isotope.
+
+When an isotope is unavailable in the local scientific dataset, display:
+
+**No validated record available in the installed dataset.**
+
+Do not automatically label it unstable, nonexistent or stable.
+
+The distinction between missing data and confirmed physical nonexistence must be preserved.
+
+## 4.2 Bohr model — simplified atomic representation
+
+The Bohr representation must be available because it is useful for introductory atomic education.
+
+However, implement its limitations correctly.
+
+Requirements:
+
+- Display concentric shell guides.
+- Display principal quantum numbers n = 1 through 7 where appropriate.
+- Display shell occupancy.
+- Display electron counts.
+- Display shell labels.
+- Provide electron configuration information.
+- Allow shell selection and inspection.
+
+The maximum shell capacity is:
+
+2n²
+
+However, this is a shell-capacity relationship, not the actual order in which electrons occupy atomic subshells.
+
+Electron filling must account for:
+
+- Subshell structure.
+- Aufbau ordering.
+- Madelung-related ordering where applicable.
+- Pauli exclusion principle.
+- Hund's rule.
+- Known ground-state exceptions.
+- Atomic charge state.
+- Excited configurations where supported.
+
+Particular attention must be given to transition-metal exceptions, including chromium and copper.
+
+**Critical restriction:**
+
+Never present the concentric rings as literal circular electron trajectories.
+
+For hydrogen-like systems, the Bohr model can describe specific energy-level behaviour under its assumptions. It is not a complete model of multi-electron atoms.
+
+Use the Bohr view as a simplified shell and energy-level representation.
+
+Label it explicitly.
+
+## 4.3 Quantum orbital representation
+
+The quantum orbital renderer must be one of AtomGram's principal scientific visualisation systems.
+
+It must represent quantum-mechanical probability distributions rather than classical electron movement.
+
+An orbital is described through a wavefunction:
+
+ψ
+
+The corresponding probability density is:
+
+|ψ|²
+
+The application must distinguish:
+
+- Wavefunction.
+- Probability amplitude.
+- Probability density.
+- Spatial probability distribution.
+- Orbital angular momentum.
+- Magnetic quantum number.
+- Electron spin.
+- Electron configuration.
+- Orbital occupancy.
+
+### Supported orbital families
+
+Implement:
+
+**s orbitals**
+- Spherical angular distribution.
+- Correct radial structure.
+- Radial nodes where applicable.
+
+**p orbitals**
+- Three conventional spatial orientations.
+- Appropriate angular distribution.
+- Correct nodal-plane behaviour.
+
+**d orbitals**
+- Five orbital states.
+- Appropriate angular structures.
+- Distinction between different orbital shapes.
+
+**f orbitals**
+- Seven orbital states.
+- Appropriate multi-lobed angular structures.
+- Correct distinction between supported orbital forms.
+
+Do not produce generic decorative blobs and label them scientifically accurate orbitals.
+
+### Orbital calculation requirements
+
+Where an actual wavefunction is available or can be calculated:
+
+1. Evaluate the appropriate radial and angular functions.
+2. Compute probability density.
+3. Normalise the distribution.
+4. Generate the 3D representation from that distribution.
+5. Apply isosurface or probability-cloud rendering.
+6. Preserve the relationship between the calculated state and its displayed geometry.
+
+For one-electron hydrogenic systems, use the appropriate hydrogenic solutions.
+
+For multi-electron atoms, distinguish between:
+
+- Exact analytical solutions.
+- Numerical solutions.
+- Mean-field approximations.
+- Precomputed theoretical orbital data.
+- Illustrative orbital geometry.
+
+Do not claim that a simplified hydrogenic wavefunction is an exact multi-electron solution.
+
+### Orbital controls
+
+Provide:
+
+- Cloud representation.
+- Surface representation.
+- Orbital type colouring.
+- Wavefunction sign/phase colouring.
+- Individual orbital selection.
+- Subshell selection.
+- Valence emphasis.
+- All orbital visibility.
+- Probability density visibility.
+- Node visibility.
+- Orbital transparency.
+- Density threshold controls.
+
+**Important phase restriction:**
+
+Wavefunction phase or sign colouring represents a mathematical convention. It is not an intrinsic physical colour.
+
+A global change of wavefunction phase does not change the associated probability density.
+
+Display this limitation in the interface.
+
+---
+
+# 5. SCIENTIFICALLY ACCURATE ELECTRON DYNAMICS
+
+This section addresses a major potential source of misleading animation.
+
+## 5.1 Do not animate classical electron orbits as physical reality
+
+An electron in an atomic stationary orbital must not be portrayed as a small planet following a definite circular path.
+
+A stationary quantum eigenstate has a time-independent probability density, even though the wavefunction may acquire a time-dependent phase.
+
+Therefore:
+
+- Do not automatically rotate electron markers around nuclei in the Orbital view.
+- Do not imply that a rotating probability cloud represents a real electron travelling around the nucleus.
+- Do not introduce arbitrary particle momentum.
+- Do not describe camera rotation as particle motion.
+
+Auto-rotation may be used as a camera function only.
+
+## 5.2 Electron excitation
+
+Where the scientific data and model support it, implement excitation between atomic energy states.
+
+Display:
+
+- Initial state.
+- Final state.
+- Initial energy.
+- Final energy.
+- Energy difference.
+- Photon absorption or emission where applicable.
+- Applicable selection rules.
+- Model assumptions.
+- Data provenance.
+
+For a supported transition:
+
+ΔE = Efinal - Einitial
+
+The photon energy must be consistent with the relevant energy difference.
+
+Do not invent transitions, lifetimes or probabilities.
+
+When transition probability or lifetime data is unavailable, display that it is unavailable rather than generating arbitrary animation timing.
+
+## 5.3 Electron relaxation
+
+Implement relaxation as a state transition only when the available atomic data and model justify it.
+
+Support:
+
+- Initial excited state.
+- Lower-energy final state.
+- Energy released.
+- Relevant transition information.
+- Emission representation where applicable.
+- State-change explanation.
+
+Do not create a visually impressive emission animation and imply that its timing or intensity represents actual measured behaviour unless supported by data.
+
+## 5.4 Electron removal and the pinch/throw interaction
+
+The application should support an interactive experience where a user can select, drag, pinch or remove an electron.
+
+However, translate this interaction into a scientifically valid experiment.
+
+The correct physical interpretation is atomic ionisation.
+
+For example:
+
+Initial state:
+Neutral sodium atom.
+
+Manipulation:
+Remove one electron.
+
+Result:
+Na⁺ ion, with 11 protons, the same nuclear composition and 10 remaining electrons.
+
+The application must explain:
+
+- The initial electronic configuration.
+- The resulting electronic configuration.
+- The resulting ionic charge.
+- The relevant ionisation energy.
+- Whether sufficient energy was supplied.
+- The final atomic state.
+- What changed and what remained unchanged.
+
+Do not portray the electron as being mechanically pinched and thrown from its atomic orbit.
+
+The user interaction may be metaphorical, but the scientific engine must process the operation as an ionisation event.
+
+Where an energy input is specified:
+
+- Compare it with the applicable ionisation threshold.
+- Reject ionisation if the supplied energy is insufficient under the stated model.
+- Calculate the resulting electron kinetic energy only where the assumed process and available data justify that calculation.
+- Preserve energy accounting.
+
+If the user does not specify an energy input, display the threshold and treat the action as an abstract state manipulation rather than claiming a physically simulated event.
+
+## 5.5 Electron momentum and uncertainty
+
+Momentum must not be assigned arbitrarily to atomic electrons.
+
+Where supported, display:
+
+- Momentum-space probability distribution.
+- Momentum expectation values.
+- Position probability distribution.
+- Relevant uncertainty relationships.
+- Wavepacket or superposition information.
+
+Apply the position-momentum uncertainty relationship:
+
+Δx Δp ≥ ħ/2
+
+Do not display precise simultaneous position and momentum as though classical particle mechanics applies without qualification.
+
+If momentum-space modelling is unavailable, clearly indicate that the application is showing a conceptual explanation rather than a calculation.
+
+---
+
+# 6. NUCLEAR STRUCTURE AND SUBATOMIC PARTICLES
+
+## 6.1 Nuclear scale and magnification
+
+Atoms and nuclei occupy radically different spatial scales.
+
+Typical atomic radii are approximately 30–300 pm.
+
+Typical nuclear radii are approximately 1–10 fm.
+
+These are broad illustrative ranges, not universal fixed dimensions.
+
+The renderer must not silently distort these scales.
+
+When the nucleus is enlarged to make internal structures visible:
+
+- Show a clear magnification indicator.
+- Identify the representation scale.
+- Explain that the scene has changed scale.
+- Preserve the distinction between atomic and nuclear dimensions.
+- Avoid implying that the nucleus naturally occupies the displayed proportion of the atom.
+
+Provide a scale disclosure panel.
+
+Suggested wording:
+
+"Magnified nuclear representation. Relative dimensions are not to physical scale."
+
+## 6.2 Proton and neutron representations
+
+Protons and neutrons are composite baryons.
+
+The proton has valence quark flavour content:
+
+uud
+
+The neutron has valence quark flavour content:
+
+udd
+
+These descriptions identify their valence flavour composition.
+
+They are not complete descriptions of the internal quantum state.
+
+The internal structure also involves:
+
+- Gluon fields.
+- Sea quark-antiquark contributions.
+- Dynamic quantum chromodynamics interactions.
+- Momentum distributions.
+- Confinement.
+- Spin and angular-momentum contributions.
+
+Do not display protons or neutrons as three permanently positioned miniature balls.
+
+Do not present a fixed three-quark arrangement as a direct physical photograph.
+
+### Required particle inspection
+
+When a user selects a proton or neutron, provide:
+
+1. Particle identity.
+2. Particle classification.
+3. Electric charge.
+4. Rest mass and uncertainty where sourced.
+5. Spin.
+6. Relevant quantum numbers.
+7. Valence quark flavour content.
+8. Gluon and sea-quark explanation.
+9. Relevant scientific source.
+10. Representation limitations.
+
+Where an internal quark representation is provided, identify it as a QCD-informed conceptual representation, not a literal static geometric structure.
+
+## 6.3 Elementary particles
+
+Create an extensible particle catalogue.
+
+At minimum, include:
+
+- Electron.
+- Up quark.
+- Down quark.
+- Photon.
+- Gluon.
+- Proton.
+- Neutron.
+
+Additional particles may include muons, taus, neutrinos and other relevant Standard Model particles.
+
+Each particle record should support:
+
+- Classification.
+- Rest mass.
+- Electric charge.
+- Spin.
+- Relevant quantum numbers.
+- Antiparticle relationship.
+- Interactions.
+- Composite or elementary classification.
+- Data provenance.
+- Uncertainty.
+- Model limitations.
+
+Do not assume every particle is relevant to ordinary atomic structure.
+
+Do not display free quarks or gluons as independently observable particles inside an ordinary atom.
+
+Quark colour is a quantum chromodynamics charge convention, not ordinary visible colour.
+
+Do not confuse particle display colours with physical properties.
+
+**Further restriction:** Quark masses are convention-dependent running parameters in a specified renormalisation scheme and scale. Do not display them without those qualifications.
+
+---
+
+# 7. NUCLEAR PHYSICS AND ISOTOPE LABORATORY
+
+Build a comprehensive nuclear inspection system.
+
+## 7.1 Nuclide identity
+
+Represent a nuclide using:
+
+- Z: proton number.
+- N: neutron number.
+- A: mass number.
+- Element identity.
+- Nuclear ground state.
+- Metastable isomer state where documented.
+- Nuclear spin.
+- Parity.
+- Atomic or nuclear mass, with the correct definition and units.
+- Stability or decay classification.
+- Data provenance.
+
+Do not conflate mass number with measured atomic mass.
+
+Do not confuse standard atomic weight with isotope-specific mass.
+
+## 7.2 Nuclear stability
+
+Provide classification views for:
+
+- Stable.
+- Radioactive.
+- Short-lived.
+- Metastable.
+- Superheavy.
+- Rare.
+- Experimentally established.
+- Predicted.
+- Unknown or insufficiently characterised.
+
+These classifications must be independently supported by source data.
+
+Do not infer nuclear stability from proton/neutron ratios alone.
+
+Do not use arbitrary colour categories to imply confirmed radioactive behaviour.
+
+For unavailable half-lives, decay modes or energies, explicitly show the absence of validated data.
+
+## 7.3 Nuclear decay
+
+Where documented data is available, implement nuclear decay observations.
+
+Support relevant modes such as:
+
+- Alpha decay.
+- Beta-minus decay.
+- Beta-plus decay.
+- Electron capture.
+- Gamma transitions.
+- Spontaneous fission, where documented.
+
+Use actual nuclear data for decay modes and branching information.
+
+For a documented half-life T½:
+
+λ = ln(2) / T½
+
+Survival probability follows:
+
+P(t) = exp(-λt)
+
+The application must distinguish the statistical behaviour of an ensemble from the unpredictable decay time of an individual nucleus.
+
+Do not implement a deterministic countdown and imply that an individual nucleus must decay at its displayed half-life.
+
+When visualising decay:
+
+- Identify the parent nuclide.
+- Identify the daughter nuclide.
+- Display the decay mode.
+- Display branching probability where available.
+- Display Q-value where supported.
+- Disclose the statistical nature of radioactive decay.
+- Preserve the original source record.
+
+If a decay pathway is not documented, do not invent it.
+
+## 7.4 Nuclear reactions and manipulation
+
+Changing protons or neutrons is not equivalent to moving a visual object.
+
+Treat these operations as nuclear composition experiments.
+
+The system must distinguish:
+
+**Composition adjustment:** A hypothetical change in the displayed proton/neutron count.
+
+**Physical reaction:** A nuclear transformation supported by a defined reaction channel and appropriate energy accounting.
+
+A hypothetical composition adjustment must not be presented as a physically demonstrated reaction.
+
+For actual reaction calculations, require applicable:
+
+- Initial particles or nuclides.
+- Final particles or nuclides.
+- Conservation of charge.
+- Conservation of nucleon number where applicable.
+- Relevant conservation laws.
+- Reaction masses.
+- Energy balance.
+- Applicable reaction data.
+- Model assumptions.
+
+Do not calculate nuclear reaction energy from incomplete or incompatible mass records.
+
+---
+
+# 8. SINGLE SOURCE OF SCIENTIFIC TRUTH
+
+## 8.1 Separate physical state from visual state
+
+Do not mix the underlying physical atomic state with presentation settings.
+
+Implement clearly separated state layers.
+
+### A. AtomicState
+
+Contains physical and scientific identity information:
+
+- Proton count.
+- Neutron count.
+- Electron count.
+- Element identity.
+- Nuclide identity.
+- Isomer identity where applicable.
+- Net charge.
+- Electronic configuration.
+- Electronic excitation state where supported.
+- Nuclear state where supported.
+- Known, hypothetical or unsupported status.
+
+### B. ObservationContext
+
+Contains:
+
+- Active element.
+- Active isotope.
+- Active atomic or nuclear state.
+- Active representation.
+- Active observation lens.
+- Selected entity.
+- Inspection context.
+- Comparison target.
+
+### C. ViewState
+
+Contains:
+
+- Camera position.
+- Zoom.
+- Rotation.
+- Background theme.
+- Orbital display mode.
+- Colour convention.
+- Labels.
+- Lighting.
+- Visibility.
+- Transparency.
+- Selected visual layers.
+
+### D. ExperimentState
+
+Contains:
+
+- Initial state snapshot.
+- Proposed manipulation.
+- Validation outcome.
+- Resulting state.
+- Energy information.
+- Assumptions.
+- Reversibility.
+- Execution record.
+
+Changing ViewState must never alter AtomicState.
+
+Switching observation lenses must never mutate physical properties.
+
+Selecting an entity must never silently change the isotope, ionisation state or nuclear configuration.
+
+## 8.2 State validation engine
+
+Create a deterministic scientific validation layer.
+
+All physical state changes must pass through it.
+
+Required operations include:
+
+- Add electron.
+- Remove electron.
+- Add neutron.
+- Remove neutron.
+- Change proton count.
+- Select isotope.
+- Select nuclear isomer.
+- Excite an electron.
+- Relax an electron.
+- Reset to neutral ground state.
+
+Every operation must return:
+
+- Whether the operation is valid.
+- Whether it is physically established.
+- Whether it is hypothetical.
+- Whether supporting data exists.
+- What changed.
+- What remained unchanged.
+- What calculations were performed.
+- What uncertainties remain.
+
+Use immutable state transitions or an equivalent architecture that prevents accidental state corruption.
+
+Provide undo and reset operations.
+
+---
+
+# 9. SCIENTIFIC DATA ARCHITECTURE AND PROVENANCE
+
+Implement the following logical data layers.
+
+## Layer 1: RawReferenceRecords
+
+Preserve source records without overwriting or silently correcting their original content.
+
+Record:
+
+- Original filename.
+- Original dataset identifier.
+- Source organisation.
+- Source version.
+- Source publication date.
+- Retrieval or local import date.
+- Data licence.
+- Checksum.
+- Import status.
+
+## Layer 2: NormalisedEntities
+
+Provide normalised entities for:
+
+- Elements.
+- Nuclides.
+- Nuclear isomers.
+- Ions.
+- Particles.
+- Particle properties.
+- Particle composition.
+- Electron configurations.
+- Quantum states.
+- Nuclear states.
+- Scientific references.
+
+## Layer 3: DerivedCalculations
+
+Store calculated properties separately from their original source values.
+
+Each calculation must identify:
+
+- Equation.
+- Input values.
+- Input provenance.
+- Units.
+- Algorithm.
+- Numerical method.
+- Assumptions.
+- Validity domain.
+- Uncertainty treatment.
+- Result.
+- Calculation status.
+
+## Layer 4: ScientificObservations
+
+Store actual observations and evaluated scientific records.
+
+Each observation should support:
+
+- Value.
+- Unit.
+- Uncertainty.
+- Measurement context.
+- Source.
+- Status.
+- Applicability.
+- Evaluation notes.
+- Conflicting data.
+- Superseded information.
+
+## Layer 5: VisualConventions
+
+Store independently:
+
+- Particle colours.
+- Orbital colours.
+- Geometry.
+- Materials.
+- Opacity.
+- Scale multipliers.
+- Nucleus magnification.
+- Lighting.
+- Selection styling.
+- Label conventions.
+
+Visual properties must never be substituted for scientific properties.
+
+## Layer 6: EducationalContent
+
+Store:
+
+- Scientific explanations.
+- Mathematical descriptions.
+- Model limitations.
+- Reusable diagrams.
+- Entity links.
+- References.
+- Educational categories.
+- Visual disclosure text.
+
+## 9.1 Missing data versus zero
+
+Never replace a missing scientific measurement with zero.
+
+Never replace unknown data with an empty string.
+
+Represent unavailable information using explicit status fields.
+
+Suggested statuses:
+
+- measured
+- evaluated
+- calculated
+- predicted
+- modelled
+- unknown
+- unmeasured
+- not_applicable
+- unavailable_in_dataset
+- conflicting
+- superseded
+
+A numeric zero must mean an actual zero quantity.
+
+For example, an elementary particle with a neutral charge may have an actual charge of zero. That is different from an unavailable charge record.
+
+Likewise, an unknown nuclear half-life must never become a half-life of zero.
+
+## 9.2 Scientific value structure
+
+Use a consistent structure similar to:
+
+```typescript
+interface ScientificValue<T> {
+  value: T | null;
+  unit: string | null;
+
+  basis:
+    | "measured"
+    | "evaluated"
+    | "calculated"
+    | "predicted"
+    | "modelled"
+    | "unknown"
+    | "not_applicable";
+
+  availability:
+    | "available"
+    | "unmeasured"
+    | "unknown"
+    | "not_applicable"
+    | "conflicting"
+    | "superseded";
+
+  uncertainty: {
+    value: number | null;
+    unit: string | null;
+    method: string | null;
+  } | null;
+
+  sourceIds: string[];
+
+  note: string | null;
+}
+```
+
+Adapt the implementation to the existing technology.
+
+Do not use this example as a reason to replace existing working infrastructure unnecessarily.
+
+Ensure that calculated results have their own provenance.
+
+A derived calculation should reference the scientific inputs and algorithms used to produce it.
+
+---
+
+# 10. SCIENTIFIC SOURCE HIERARCHY
+
+Use scientific sources according to the domain they are authoritative for.
+
+Prioritise:
+
+### Atomic properties and spectra
+
+NIST Atomic Spectra Database:
+
+https://physics.nist.gov/asd
+
+Use for applicable atomic energy levels, ionisation energies, configurations and spectral information.
+
+### Standard atomic weights and isotopic compositions
+
+IUPAC Commission on Isotopic Abundances and Atomic Weights:
+
+https://ciaaw.org/
+
+Use standard atomic weights with their proper normal-material scope and applicable uncertainty or interval.
+
+Never substitute standard atomic weight for the mass of an individual isotope.
+
+### Nuclear structure and decay
+
+IAEA LiveChart of Nuclides and ENSDF:
+
+https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html
+
+Use for applicable evaluated nuclear structure and decay information.
+
+### Atomic masses and nuclear evaluations
+
+Atomic Mass Data Center:
+
+https://amdc.impcas.ac.cn/
+
+Argonne National Laboratory atomic mass resources:
+
+https://www.anl.gov/phy/atomic-mass-data-resources
+
+Check the actual evaluation edition and publication dates before importing data.
+
+### Elementary particle properties
+
+Particle Data Group:
+
+https://pdg.lbl.gov/
+
+Use for elementary particle properties, Standard Model classifications, particle masses, quantum numbers and relevant theoretical reviews.
+
+### Supplementary chemistry data
+
+PubChem:
+
+https://pubchem.ncbi.nlm.nih.gov/
+
+Use as a supplementary data source where appropriate. Preserve its underlying provenance rather than assuming every property is a primary scientific measurement.
+
+### External visual reference
+
+33Science:
+
+https://33science.com/atom-3d-model/
+
+Use only as a functional and educational interaction reference.
+
+Do not treat its diagrams, colours or geometry as scientific measurements.
+
+Do not copy its source code or assets unless the applicable licence has been explicitly verified.
+
+**Source rule:** A source must be authoritative for the specific property being imported. Do not assume one database is authoritative for every scientific domain.
+
+---
+
+# 11. ATOMIC AND QUANTUM VISUALISATION ENGINE
+
+Develop or extend a shared 3D observation stage.
+
+Suggested logical component:
+
+AtomicStage3D
+
+Its responsibilities include:
+
+- Camera control.
+- Orbit.
+- Pan.
+- Zoom.
+- Camera reset.
+- Smooth camera focus.
+- Scene lighting.
+- Background management.
+- Object selection.
+- Entity isolation.
+- Highlighting.
+- Visual layer management.
+- Scale disclosure.
+- Representation switching.
+
+Use the existing 3D library where appropriate.
+
+Do not introduce a second rendering engine without a documented technical reason.
+
+## 11.1 Representation switcher
+
+Provide:
+
+1. Bohr.
+2. Orbital.
+3. Nuclear.
+4. Particle.
+
+Every view reads from the same physical state and applicable scientific records.
+
+Each renderer must be a presentation consumer, not an independent scientific database.
+
+## 11.2 Nuclear renderer
+
+Support:
+
+- Nucleus composition.
+- Proton/neutron identification.
+- Nuclear state information.
+- Nuclear radius information where available.
+- Nuclear density or structure information where supported.
+- Magnification disclosures.
+- Nuclear stability information.
+
+Do not automatically generate the same geometry for every nuclide and claim that it represents its experimentally established nuclear shape.
+
+Where a generic conceptual nucleus is used, identify it as such.
+
+## 11.3 Particle renderer
+
+Provide deeper inspection of:
+
+- Proton.
+- Neutron.
+- Electron.
+- Quark.
+- Other supported particles.
+
+Display the correct particle classification and applicable properties.
+
+Allow users to move between atomic, nuclear and subatomic inspection levels without losing the selected atomic context.
+
+---
+
+# 12. OBSERVATION LENSES
+
+Create a dedicated Observation Lens system.
+
+All lenses must read the same scientific records and AtomicState.
+
+They must not duplicate or modify underlying scientific data.
+
+## Lens 1: Established Observations
+
+Display measured and evaluated observations as separate categories.
+
+Show:
+
+- Experimental values.
+- Evaluated values.
+- Units.
+- Uncertainties.
+- Data sources.
+- Experimental or evaluation context.
+- Limitations.
+
+Never combine evaluated and measured values into an undifferentiated evidence category.
+
+## Lens 2: Theoretical Models
+
+Show:
+
+- Governing theory.
+- Mathematical equations.
+- Assumptions.
+- Applicable physical conditions.
+- Validity range.
+- Simplifications.
+- Numerical approximations.
+
+## Lens 3: Quantum Properties
+
+Show:
+
+- Quantum numbers n, l, ml and ms.
+- Orbital configuration.
+- Occupancy.
+- Spin.
+- Probability density.
+- Wavefunction information where supported.
+- Quantum uncertainty and limitations.
+
+## Lens 4: Nuclear Properties
+
+Show:
+
+- Z.
+- N.
+- A.
+- Nuclear ground state.
+- Isomer information.
+- Binding energy where available.
+- Nuclear mass.
+- Stability.
+- Decay information.
+- Source provenance.
+
+## Lens 5: Hypothetical Conditions
+
+Allow users to explore unsupported or hypothetical states separately.
+
+Clearly identify:
+
+- Proposed changes.
+- Whether the state has a known scientific record.
+- Applicable assumptions.
+- Missing data.
+- Possible interpretations.
+- What cannot be concluded.
+
+A hypothetical state must never appear in the established-observation category.
+
+## Lens 6: Comparative Observation
+
+Compare:
+
+- Two elements.
+- Two isotopes.
+- Different ionic states.
+- Ground versus excited states.
+- Different electron configurations.
+- Different nuclear states.
+- Different calculation models.
+
+Display differences in actual scientific quantities and clearly disclose differences in model basis.
+
+---
+
+# 13. CONTROLLED EXPERIMENT WORKBENCH
+
+Create a proper experimentation interface.
+
+Every experiment must contain:
+
+**Initial State**
+
+The complete starting composition and relevant scientific properties.
+
+**Manipulated Variable**
+
+The specific change made by the user.
+
+**Validation**
+
+Scientific and computational validation of the proposed operation.
+
+**Resulting State**
+
+The new state, or an explicit rejection when the proposed process is unsupported or invalid.
+
+**Explanation**
+
+Why the result occurred.
+
+**Scientific Basis**
+
+The governing equations, measurements, evaluations or model.
+
+**Energy Accounting**
+
+Energy input or output where calculable and relevant.
+
+**Reversibility**
+
+Whether the change is reversible and under what physical conditions.
+
+**Limitations**
+
+What the experiment does not demonstrate.
+
+## 13.1 Required experiments
+
+Implement:
+
+- Remove an electron.
+- Add an electron.
+- Change ionisation state.
+- Excite an electron.
+- Relax an electron.
+- Add a neutron.
+- Remove a neutron.
+- Change proton count as a hypothetical nuclear composition experiment.
+- Compare isotope configurations.
+- Compare ionisation states.
+- Inspect supported nuclear decay.
+- Compare documented energy states.
+
+Maintain an experiment history.
+
+Allow users to return to the original state.
+
+Do not execute invalid operations silently.
+
+---
+
+# 14. ENTITY LINKING AND CONTEXTUAL INSPECTION
+
+Implement entity-based navigation.
+
+Support links such as:
+
+```text
+#sel=proton
+#sel=neutron
+#sel=electron
+#sel=nucleus
+#sel=shell-2
+#sel=orbital-2p
+#sel=orbital-3d
+```
+
+When an entity is selected:
+
+1. Resolve the requested entity.
+2. Check whether that entity exists in the active context.
+3. Highlight the corresponding object.
+4. Focus the camera.
+5. Open the contextual inspector.
+6. Display applicable scientific information.
+7. Preserve the existing AtomicState.
+
+Do not reset or modify the element, isotope or electron count as a side effect of selection.
+
+Invalid entity links must return a meaningful error or unavailable status.
+
+---
+
+# 15. INTERFACE DESIGN — 33SCIENCE-INSPIRED REDESIGN
+
+Implement a modern, dark-first scientific observation interface.
+
+Do not sacrifice scientific information for visual simplicity.
+
+## 15.1 Header and element navigation
+
+Provide:
+
+- Searchable periodic table.
+- Elements 1–118.
+- Element symbols.
+- Element names.
+- Atomic numbers.
+- Search by symbol, name or atomic number.
+
+Provide quick-selection chips for:
+
+H, He, Li, C, N, O, F, Ne, Na, Mg, Al, Si, P, S, Cl, K, Ca, Fe, Cu, Zn, Ag, Au, Hg and U.
+
+## 15.2 Element information panel
+
+Display:
+
+- Element symbol.
+- Element name.
+- Atomic number.
+- Proton count.
+- Neutron count.
+- Electron count.
+- Mass number.
+- Isotope identity.
+- Net charge.
+- Standard atomic weight.
+- Ground-state electron configuration.
+- Electron shell occupancy.
+- Valence information.
+
+Standard atomic weight must carry its applicable scope and uncertainty.
+
+For superheavy elements or elements without a standard atomic weight, show the appropriate documented convention or unavailable status.
+
+Do not substitute an isotope mass or mass number without identifying it.
+
+## 15.3 Particle steppers
+
+Provide plus/minus controls for:
+
+- Protons.
+- Neutrons.
+- Electrons.
+
+The application must explain the resulting physical interpretation.
+
+Examples:
+
+Proton change → elemental identity changes.
+
+Neutron change → nuclide composition changes.
+
+Electron change → ionic charge changes.
+
+Unsupported combinations must be identified as hypothetical or unavailable in the local dataset.
+
+Provide a Reset to Neutral Ground State action.
+
+## 15.4 Orbital controls
+
+Provide:
+
+- Cloud.
+- Surface.
+- Orbital type.
+- Wave phase.
+- Valence.
+- All.
+- Individual subshell selection.
+- Labels.
+- Probability density.
+- Nodes.
+- Transparency.
+
+## 15.5 Dark background controls
+
+Provide:
+
+- Pitch Black: `#000000`
+- Deep Slate: `#070b12`
+- Charcoal: `#111622`
+- Custom hexadecimal colour.
+
+Ensure contrast-safe visibility for:
+
+- Electron markers.
+- Orbital surfaces.
+- Nucleus.
+- Proton and neutron colours.
+- Labels.
+- Selection outlines.
+- Axes.
+- Measurement indicators.
+
+Colour schemes must be stable and configurable.
+
+Do not imply that the selected colours are physical particle colours.
+
+## 15.6 Keyboard controls
+
+Support:
+
+- `1` = Bohr.
+- `2` = Orbital.
+- `L` = Toggle labels.
+- `Space` = Pause/resume camera auto-rotation.
+- `R` = Reset camera.
+- `Esc` = Clear selection or close modal.
+
+Do not let keyboard shortcuts interfere with text inputs.
+
+---
+
+# 16. EDUCATIONAL DIAGRAMS AND SCIENTIFIC VISUAL ASSETS
+
+Expand the existing diagram library.
+
+Every diagram must have its own metadata.
+
+Required metadata:
+
+- Diagram ID.
+- Subject.
+- Scientific concept.
+- Representation type.
+- Scientific source.
+- Data basis.
+- Model description.
+- Limitations.
+- Linked entities.
+- Related elements.
+- Applicable particle or nuclide states.
+
+Create reusable diagram specifications rather than drawing unrelated hard-coded diagrams for every element.
+
+Prioritise:
+
+- Atomic shell diagrams.
+- Electron configuration diagrams.
+- Orbital probability diagrams.
+- Orbital node diagrams.
+- Nuclear composition diagrams.
+- Nuclear decay diagrams.
+- Proton structure.
+- Neutron structure.
+- Quark and gluon conceptual diagrams.
+- Particle classification diagrams.
+- Energy transition diagrams.
+- Isotope comparison diagrams.
+- Atomic scale comparison diagrams.
+
+Whenever possible, the same validated source records should drive both the numerical readout and the diagram.
+
+Do not allow a diagram to contradict its associated scientific record.
+
+---
+
+# 17. PERFORMANCE AND RENDERING ENGINEERING
+
+The application must run responsively on ordinary desktop hardware and remain usable on mobile devices.
+
+Use:
+
+- Level of detail.
+- Progressive rendering.
+- Geometry caching.
+- Material caching.
+- Efficient particle instancing.
+- Lazy loading of non-essential diagrams.
+- Controlled animation updates.
+- WebGL resource disposal.
+- Texture and memory management.
+- Efficient mathematical calculations.
+
+Avoid recalculating expensive numerical models inside every rendering frame.
+
+Separate:
+
+1. Scientific calculation.
+2. Data lookup.
+3. State transitions.
+4. Visual geometry generation.
+5. Camera and rendering updates.
+
+Use precomputed data when scientifically justified and properly attributed.
+
+Do not simulate complex quantum or nuclear physics using arbitrary random motion simply because a complete solver would be computationally difficult.
+
+A computationally honest approximation is preferable to an inaccurate simulation.
+
+---
+
+# 18. SCIENTIFIC MODEL IMPLEMENTATION TIERS
+
+Use explicit implementation tiers so users and developers know what the application can actually calculate.
+
+### Tier 1 — Verified data representation
+
+Displays locally sourced scientific records without pretending to perform a new physical calculation.
+
+Examples:
+
+- Atomic masses.
+- Nuclear masses.
+- Evaluated half-lives.
+- Ionisation energies.
+- Element properties.
+- Particle properties.
+
+### Tier 2 — Deterministic analytical calculations
+
+Calculates quantities using documented equations with known applicability.
+
+Examples:
+
+- Nuclear composition.
+- Mass number.
+- Net charge.
+- Shell-capacity calculations.
+- Supported hydrogenic energy levels.
+- Supported energy differences.
+- Simple quantitative relationships.
+
+### Tier 3 — Documented numerical approximations
+
+Uses a defined numerical method or precomputed theoretical data.
+
+Must expose:
+
+- Method.
+- Numerical assumptions.
+- Input parameters.
+- Resolution.
+- Convergence or error information where available.
+- Model limitations.
+
+### Tier 4 — Conceptual and illustrative representations
+
+Used when the application cannot perform a scientifically defensible calculation.
+
+Must be marked clearly as illustrative.
+
+The application must not describe Tier 4 output as a scientific simulation.
+
+Do not claim to perform time-dependent Schrödinger equation simulations, many-electron ab initio calculations, relativistic Dirac calculations or nuclear many-body simulations unless the relevant computational method actually exists, is implemented correctly and has been validated.
+
+---
+
+# 19. VISUAL AND SCIENTIFIC DISCLOSURE SYSTEM
+
+Every major representation must include a persistent model disclosure.
+
+Suggested disclosures:
+
+**Bohr**
+
+"Simplified shell and energy-level representation. Electron rings are not literal particle trajectories."
+
+**Orbital**
+
+"Quantum-mechanical probability representation. The displayed surface is a selected probability-density boundary, not a solid physical shell."
+
+**Nucleus**
+
+"Magnified nuclear representation. Dimensions and internal geometry are model-dependent unless explicitly linked to measured or evaluated data."
+
+**Particle**
+
+"Subatomic structure representation. Displayed geometry is a conceptual or model-based visualisation, not a direct optical image."
+
+**Hypothetical**
+
+"This configuration is exploratory. Experimental existence or physical stability has not been established by the available data."
+
+**Calculated**
+
+"Calculated value. See the governing model, input data and assumptions."
+
+**Predicted**
+
+"Model prediction. This is not an experimentally measured observation."
+
+These disclosures must be context-sensitive and consistent across the application.
+
+---
+
+# 20. IMPLEMENTATION PHASES
+
+Execute the project sequentially.
+
+Do not attempt a wholesale rewrite before understanding the actual codebase.
+
+## Phase 0 — Repository and Approximation Audit
+
+- Inspect all source files.
+- Inspect all existing data.
+- Map current architecture.
+- Map existing interactions.
+- Record scientific limitations.
+- Establish build and test baseline.
+- Produce Approximation Register.
+- Identify critical discrepancies.
+
+Deliverable: verified architecture and approximation audit.
+
+## Phase 1 — Scientific Data and Provenance
+
+- Preserve raw datasets.
+- Build normalised scientific entities.
+- Implement provenance.
+- Implement missing-data handling.
+- Separate measured/evaluated/predicted/calculated values.
+- Validate element and isotope records.
+- Record discrepancies.
+
+Deliverable: validated scientific data foundation.
+
+## Phase 2 — AtomicState and Validation Engine
+
+- Implement physical atomic state.
+- Separate physical state from UI state.
+- Implement invariant checks.
+- Implement deterministic state transitions.
+- Implement scientific validity classification.
+- Implement undo and reset.
+
+Deliverable: scientifically validated state-management layer.
+
+## Phase 3 — Representation Architecture
+
+- Establish unified AtomicStage3D.
+- Implement representation switching.
+- Separate renderers.
+- Implement scale disclosure.
+- Implement entity selection.
+- Improve camera controls.
+
+Deliverable: unified observation stage.
+
+## Phase 4 — Scientific Atomic Visualisations
+
+- Correct Bohr representation.
+- Implement orbital probability distributions.
+- Add quantum-state information.
+- Implement nuclear representation.
+- Implement particle-level inspection.
+- Standardise visual conventions.
+
+Deliverable: scientifically classified atomic, orbital, nuclear and particle models.
+
+## Phase 5 — Interactive Experiments
+
+- Implement electron removal/addition.
+- Implement excitation and relaxation where supported.
+- Implement isotope changes.
+- Implement hypothetical nuclear composition changes.
+- Implement energy accounting where supported.
+- Implement experiment history.
+
+Deliverable: validated experimental workbench.
+
+## Phase 6 — Observation Lenses
+
+- Implement established observations.
+- Implement evaluated data inspection.
+- Implement theoretical models.
+- Implement quantum lens.
+- Implement nuclear lens.
+- Implement hypothetical lens.
+- Implement comparative lens.
+
+Deliverable: unified scientific inspection system.
+
+## Phase 7 — Element and Nuclear Laboratory
+
+- Expand the element database.
+- Expand isotope coverage.
+- Include documented nuclear isomers.
+- Include supported ions.
+- Add stability classifications.
+- Add radioactive properties.
+- Add scientific comparison functions.
+
+Deliverable: comprehensive locally supported atomic and nuclear laboratory.
+
+## Phase 8 — Educational Integration
+
+- Implement entity-linked educational content.
+- Build reusable diagrams.
+- Add scientific explanation panels.
+- Add provenance inspection.
+- Improve contextual navigation.
+
+Deliverable: integrated scientific education system.
+
+## Phase 9 — Performance and Final Validation
+
+- Test application performance.
+- Test offline operation.
+- Verify data integrity.
+- Verify state transitions.
+- Verify rendering consistency.
+- Verify scientific invariants.
+- Verify all existing routes and functionality.
+- Fix regressions.
+
+Deliverable: verified implementation and completion report.
+
+---
+
+# 21. AUTOMATED SCIENTIFIC VALIDATION REQUIREMENTS
+
+Create automated tests for scientific and application integrity.
+
+## 21.1 Element dataset
+
+Verify:
+
+- Atomic numbers 1–118.
+- No duplicate atomic numbers.
+- Unique element symbols.
+- Unique element names.
+- Correct element identity.
+- Explicit missing-data handling.
+- Valid source provenance.
+
+## 21.2 Atomic state
+
+Verify:
+
+- A = Z + N.
+- q = Z - Ne.
+- Changing Ne does not change Z.
+- Changing Ne does not change N.
+- Changing N does not change element identity.
+- Changing Z updates element identity.
+- Reset restores the correct neutral ground state.
+
+## 21.3 Electron configuration
+
+Test representative cases including:
+
+- Hydrogen.
+- Helium.
+- Carbon.
+- Sodium.
+- Chlorine.
+- Iron.
+- Chromium.
+- Copper.
+- Relevant common ions.
+
+Test shell occupancy, subshell occupancy and ground-state configurations against the selected authoritative data or explicitly labelled algorithm.
+
+Do not use a simplistic filling algorithm as the sole authority for every element and ion.
+
+## 21.4 Orbital calculations
+
+Where a mathematical orbital implementation exists, test:
+
+- Probability density is non-negative.
+- Normalisation.
+- Appropriate angular structure.
+- Correct nodal behaviour.
+- Correct orbital family.
+- Correct relationship between wavefunction and probability density.
+
+For a hydrogenic 1s orbital, verify spherical symmetry.
+
+For p orbitals, verify the expected angular nodal plane.
+
+For higher orbitals, verify the mathematical angular behaviour rather than relying only on their rendered appearance.
+
+## 21.5 Nuclear data
+
+Test:
+
+- Nuclide identity.
+- Isomer identification.
+- Mass-number calculations.
+- Stability-status handling.
+- Half-life handling.
+- Decay classifications.
+- Missing nuclear properties.
+- Predicted versus experimentally established records.
+
+## 21.6 Particle data
+
+Test:
+
+- Particle classification.
+- Charge.
+- Spin.
+- Mass.
+- Composite versus elementary classification.
+- Proton valence flavour content.
+- Neutron valence flavour content.
+- Source provenance.
+- Missing values.
+
+## 21.7 Experiment validation
+
+Test:
+
+- Electron removal.
+- Electron addition.
+- Insufficient ionisation energy.
+- Ionisation energy records.
+- Neutron manipulation.
+- Proton manipulation.
+- Unsupported nuclear combinations.
+- Hypothetical state classification.
+- Undo.
+- Reset.
+- Energy accounting.
+- No unintended state mutation.
+
+## 21.8 Navigation and rendering
+
+Test:
+
+- Bohr to Orbital.
+- Orbital to Nuclear.
+- Nuclear to Particle.
+- Element selection.
+- Isotope selection.
+- Entity selection.
+- #sel navigation.
+- Camera focus.
+- Isolation.
+- Background changes.
+- Keyboard controls.
+- Mobile interactions.
+
+Verify that switching views does not modify AtomicState.
+
+---
+
+# 22. OFFLINE ACCEPTANCE TESTS
+
+The following are mandatory.
+
+1. Run the application with external network access unavailable.
+2. Load the application directly from localhost.
+3. Verify all application assets load locally.
+4. Verify scientific data is available offline.
+5. Verify diagrams and fonts are available offline.
+6. Verify 3D rendering works offline.
+7. Verify that changing elements does not initiate remote requests.
+8. Verify that switching representations does not initiate remote requests.
+9. Verify that observation lenses do not initiate remote requests.
+10. Verify that there are zero unexpected external network requests.
+
+Use the browser's Network instrumentation or automated interception to verify this.
+
+The acceptance requirement is:
+
+**Zero external runtime network requests.**
+
+Localhost requests are permitted.
+
+---
+
+# 23. VISUAL ACCEPTANCE CRITERIA
+
+The completed application must provide:
+
+- Responsive dark-first scientific interface.
+- Full periodic table selection.
+- Element and isotope inspection.
+- Bohr representation.
+- Quantum orbital representation.
+- Nuclear representation.
+- Subatomic particle inspection.
+- Consistent particle colour identity.
+- Dark backdrop switching.
+- Custom backdrop colour.
+- Free camera movement.
+- Zoom and pan.
+- Selection and isolation.
+- Contextual scientific information.
+- Scientific model disclosures.
+- Observation lenses.
+- Controlled experiments.
+- Provenance inspector.
+- Reusable scientific diagrams.
+
+Visual similarity to 33Science is not sufficient evidence of completion.
+
+Each function must demonstrably work.
+
+---
+
+# 24. FINAL COMPLETION REPORT
+
+Do not report completion based on visual appearance alone.
+
+Produce a structured report containing:
+
+## A. Repository Audit
+
+Actual inspected file paths.
+
+Actual modified file paths.
+
+Actual created file paths.
+
+Existing subsystems retained.
+
+Existing subsystems replaced and justification.
+
+## B. Approximation Correction Report
+
+For every identified approximation:
+
+- Original implementation.
+- Scientific problem.
+- Correction implemented.
+- New mathematical or data basis.
+- Remaining limitation.
+- Validation result.
+
+Identify approximations deliberately retained for educational purposes.
+
+Explain why they are scientifically acceptable when properly disclosed.
+
+## C. Scientific Data Audit
+
+Report:
+
+- Element coverage.
+- Isotope coverage.
+- Particle coverage.
+- Data provenance.
+- Source versions.
+- Missing records.
+- Predicted records.
+- Evaluated records.
+- Measured records.
+- Conflicting records.
+- Unresolved discrepancies.
+
+## D. Scientific Functionality
+
+Report whether the following genuinely function:
+
+- Atomic state validation.
+- Electron configuration handling.
+- Bohr representation.
+- Quantum orbital rendering.
+- Nuclear representation.
+- Particle inspection.
+- Nuclear decay where supported.
+- Electron ionisation.
+- Excitation and relaxation where supported.
+- Controlled experiments.
+- Energy accounting.
+- Observation lenses.
+- Provenance inspection.
+
+For unavailable functionality, report it explicitly.
+
+## E. Verification
+
+Provide:
+
+- Exact build command.
+- Exact test commands.
+- Test totals.
+- Passing tests.
+- Failing tests.
+- Skipped tests.
+- Offline verification results.
+- Runtime verification.
+- Performance observations.
+- Outstanding errors.
+
+## F. Remaining Limitations
+
+Identify anything that still relies on:
+
+- Simplified mathematical models.
+- Precomputed datasets.
+- Incomplete scientific observations.
+- Illustrative geometry.
+- Unsupported physical assumptions.
+- Future implementation.
+
+Do not describe an unimplemented subsystem as complete.
+
+---
+
+# 25. FINAL EXECUTION DIRECTIVE
+
+Implement the application in the workspace specified above.
+
+The order of authority is:
+
+1. Physical and scientific correctness.
+2. Verified experimental and evaluated evidence.
+3. Mathematical validity.
+4. Data provenance.
+5. Correct state transitions.
+6. Rendering integrity.
+7. Educational clarity.
+8. Visual presentation.
+
+Do not reverse this order.
+
+Where the existing AtomGram implementation is scientifically approximate, inspect it and determine whether it can be corrected, whether it needs a different mathematical representation, or whether it must remain explicitly illustrative.
+
+Do not sacrifice existing functionality unnecessarily.
+
+Do not create fabricated measurements, unreferenced properties, arbitrary particle motion, fictitious energy transitions or simulated physical processes unsupported by the underlying model.
+
+When a scientifically accurate calculation is achievable, implement and test it.
+
+When an approximation is necessary, implement the best defensible approximation and disclose its limitations.
+
+When evidence or data is unavailable, preserve the uncertainty.
+
+When a proposed operation is physically unsupported, distinguish a hypothetical exploration from an established physical process.
+
+**The application must communicate not only what a scientific model displays, but also what the model can legitimately establish.**
+
+The ultimate objective is to make AtomGram a scientifically disciplined, interactive environment where users can investigate atomic and subatomic structures, examine the evidence, manipulate valid experimental variables, compare theoretical models and understand the limits of what is being represented.
+
+**A visually impressive result is not a scientifically successful result unless the underlying representation, calculations, data and limitations are defensible.**
