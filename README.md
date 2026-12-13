@@ -1,14 +1,14 @@
-# AtomGram — Interactive 3D Atomic, Nuclear & Subatomic Explorer
+# AtomiGram — Interactive 3D Atomic, Nuclear & Subatomic Explorer
 
-AtomGram is a client-side, local-first, single-page scientific visualization workbench for exploring atomic structure, nuclear composition, subatomic constituents (protons, neutrons, quarks, gluons), and quantum field frameworks. It is built with strict epistemic transparency so that every visualization is explicitly labeled as a **model**—never mistaken for a direct physical photograph or raw measurement.
+AtomiGram is a client-side, local-first, single-page scientific visualization workbench for exploring atomic structure, nuclear composition, subatomic constituents (protons, neutrons, quarks, gluons), and quantum field frameworks. It is built with strict epistemic transparency so that every visualization is explicitly labeled as a **model**—never mistaken for a direct physical photograph or raw measurement.
 
 ## Public Static Edition
 
-A public static edition of AtomGram is available to explore in a web browser:
+A public static edition of AtomiGram is available to explore in a web browser:
 
-**[Launch AtomGram — Public Demo](https://huggingface.co/spaces/TheWheke/atomgram/)**
+**[Launch AtomiGram — Public Demo](https://huggingface.co/spaces/TheWheke/atomigram/)**
 
-The public edition allows anyone to view and test the AtomGram graphical interface before deciding whether to install and run the complete local system. It is a separately published static build hosted on Hugging Face Spaces; this repository remains the source for the complete local AtomGram system.
+The public edition allows anyone to view and test the AtomiGram graphical interface before deciding whether to install and run the complete local system. It is a separately published static build hosted on Hugging Face Spaces; this repository remains the source for the complete local AtomiGram system.
 
 ---
 
@@ -91,7 +91,7 @@ flowchart TD
 ## Repository Tree
 
 ```text
-atomgram/
+atomigram/
 ├── index.html                        # Application HTML shell
 ├── package.json                      # Dependencies, build, and test scripts
 ├── tsconfig.json                     # TypeScript compiler configuration
@@ -123,15 +123,15 @@ atomgram/
     └── [platform scaffold]           # Unused App Builder auth/db/multiplayer modules (disabled)
 ```
 
-> **Note:** If initialized from the App Builder snapshot, inactive platform scaffolding under `src/lib/auth/`, `src/lib/db.ts`, `src/lib/app-data/`, and `src/lib/multiplayer/` remains disabled via `VITE_AUTH_ENABLED=false` and is never queried by AtomGram.
+> **Note:** If initialized from the App Builder snapshot, inactive platform scaffolding under `src/lib/auth/`, `src/lib/db.ts`, `src/lib/app-data/`, and `src/lib/multiplayer/` remains disabled via `VITE_AUTH_ENABLED=false` and is never queried by AtomiGram.
 
 ---
 
 ## Levels of Scientific Accuracy
 
-AtomGram separates **established physical quantities** from **mathematical approximations** and **pedagogical visualisations**. Every view and data field maps to an explicit accuracy tier surfaced in the **Lens** tab and **Register**.
+AtomiGram separates **established physical quantities** from **mathematical approximations** and **pedagogical visualisations**. Every view and data field maps to an explicit accuracy tier surfaced in the **Lens** tab and **Register**.
 
-| Accuracy Tier | Epistemic Status | What It Covers in AtomGram | Explicit Limitations & Guardrails |
+| Accuracy Tier | Epistemic Status | What It Covers in AtomiGram | Explicit Limitations & Guardrails |
 | :--- | :--- | :--- | :--- |
 | **Tier 1: Established Counts & Definitions** | `EXPERIMENTALLY OBSERVED` / `EXACT DEFINITION` | Atomic numbers ($Z = 1\text{–}118$), proton/neutron counts ($Z, N, A$), elementary electric charges ($+1e, -1e, +\frac{2}{3}e, -\frac{1}{3}e$), spin quantum numbers, and SI exact constants ($c$). | Discrete integer counts and conserved quantum numbers are exact within the Standard Model, but they do not describe spatial geometry. |
 | **Tier 2: Measured Curated Reference Data** | `EXPERIMENTALLY MEASURED` (Curated Subset) | Standard atomic weights, curated textbook nuclide half-lives ($^{1}\text{H}$ through $^{239}\text{Pu}$), principal decay modes, and Rydberg spectroscopic constants. | Uses a curated textbook subset rather than a live ENSDF/IAEA database; minor decay branching fractions are omitted, and uninstalled nuclides report `"record not installed"`. |
@@ -183,7 +183,7 @@ npm test
 npm run build
 ```
 
-Because AtomGram requires no backend or database (`VITE_AUTH_ENABLED=false`), the compiled static output can be deployed directly to any static host—Vercel, Netlify, Cloudflare Pages, or GitHub Pages.
+Because AtomiGram requires no backend or database (`VITE_AUTH_ENABLED=false`), the compiled static output can be deployed directly to any static host—Vercel, Netlify, Cloudflare Pages, or GitHub Pages.
 
 ---
 
