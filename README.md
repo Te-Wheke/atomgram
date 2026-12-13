@@ -2,10 +2,20 @@
 
 AtomGram is a client-side, local-first, single-page scientific visualization workbench for exploring atomic structure, nuclear composition, subatomic constituents (protons, neutrons, quarks, gluons), and quantum field frameworks. It is built with strict epistemic transparency so that every visualization is explicitly labeled as a **model**—never mistaken for a direct physical photograph or raw measurement.
 
+## Public Static Edition
+
+A public static edition of AtomGram is available to explore in a web browser:
+
+**[Launch AtomGram — Public Demo](https://huggingface.co/spaces/TheWheke/atomgram/)**
+
+The public edition allows anyone to view and test the AtomGram graphical interface before deciding whether to install and run the complete local system. It is a separately published static build hosted on Hugging Face Spaces; this repository remains the source for the complete local AtomGram system.
+
 ---
+
 
 ## Table of Contents
 
+- [Public Static Edition](#public-static-edition)
 - [Core Design Principles](#core-design-principles)
 - [Architecture & Data-Flow](#architecture--data-flow)
 - [Repository Tree](#repository-tree)
